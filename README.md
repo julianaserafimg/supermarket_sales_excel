@@ -13,10 +13,7 @@ https://raw.githubusercontent.com/selva86/datasets/master/supermarket_sales.csv
 
 
 
-Principais conclusoesÇ
-O supermercado faturou US$ 322.966,75 em 1.000 vendas, com ticket médio de US$ 322,97.
-Food and beverages foi a categoria com maior lucro bruto: US$ 2.673,56.
-A filial C, de Naypyitaw, teve o maior faturamento: US$ 110.568,71.
-Ewallet foi a forma de pagamento mais usada, com 345 vendas.
-A filial C também teve a melhor avaliação média dos clientes: 7,07.
+Principais conclusoes
+
+         -> Analisando os dados, o supermercado teve um faturamento de US$ 322.966,75 em 1.000 vendas, com um gasto médio de US$ 322,97 por compra. A categoria de alimentos e bebidas foi a mais lucrativa, o que mostra sua importância para o negócio. A filial C, em Naypyitaw, apresentou o melhor desempenho, tanto em faturamento quanto na avaliação dos clientes. Além disso, a carteira digital (Ewallet) foi a forma de pagamento mais utilizada, indicando uma preferência dos clientes por esse tipo de pagamento, embora a diferença em relação às outras opções possa ser pequena.
 
